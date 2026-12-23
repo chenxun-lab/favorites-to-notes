@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/notes.py
+!/sources.py
+!/README.md
+!/AGENTS.md
+!/LICENSE
+!/requirements-optional.txt
+!/test_notes.py
+!/feeds.example.json
+!/example/
+!/example/input.json
+!/example/clip.vtt
+!/example/expected.md

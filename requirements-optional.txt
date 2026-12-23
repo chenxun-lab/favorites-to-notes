@@ -1,0 +1,5 @@
+# Optional only. Core import, search, read, apply, NASA and Bilibili lists use stdlib.
+playwright==1.66.1
+yt-dlp==2026.12.12
+faster-whisper==1.2.1
+av==16.0.1
